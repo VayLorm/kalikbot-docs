@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="None">
+        
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>My Docs</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body class="homepage">
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href=".">My Docs</a>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#kalikbot-kalik" class="nav-link">KalikBot (Kalik) — бот‑помощник для техникума</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Содержание</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Возможности</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#todo" class="nav-link">To‑Do список</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Команды</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Уровни пользователей:</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">Технологии</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">Установка</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_7" class="nav-link">Конфигурация</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_8" class="nav-link">Структура проекта</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_9" class="nav-link">Разработка</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_10" class="nav-link">Лицензия</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_11" class="nav-link">Контакты / Автор</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="kalikbot-kalik">KalikBot (Kalik) — бот‑помощник для техникума</h1>
+<p><strong>KalikBot</strong> — Telegram‑бот, создан для упрощения студенческой жизни: расписание, дежурства, информация о студентах и др.</p>
+<hr />
+<h2 id="_1">Содержание</h2>
+<ul>
+<li><a href="#to-do-список">To‑Do список</a></li>
+<li><a href="#команды">Команды</a></li>
+<li><a href="#уровни-пользователей">Уровни пользователей</a></li>
+<li><a href="#установка">Установка</a></li>
+<li><a href="#конфигурация">Конфигурация</a></li>
+<li><a href="#использование">Использование</a></li>
+<li><a href="#разработка">Разработка</a></li>
+<li><a href="#структура-проекта">Структура проекта</a></li>
+<li><a href="#лицензия">Лицензия</a></li>
+<li><a href="#контакты">Контакты</a></li>
+</ul>
+<hr />
+<h2 id="_2">Возможности</h2>
+<ul>
+<li>Просмотр информации о себе из базы данных</li>
+<li>Просмотр информации о других (пока только создателю, в будущем только куратору и выше)</li>
+<li>Узнавание айди пользователя</li>
+<li>Изменение типа пользователя</li>
+<li>Изменения группы пользователя</li>
+<li>Поиск пользователей по группе</li>
+</ul>
+<hr />
+<h2 id="todo">To‑Do список</h2>
+<ul>
+<li>Возможность пригласить бота в группы</li>
+<li>Никнейм и отклик на него</li>
+<li>Базовые команды (<code>Калик, пинг</code>, <code>Калик, айди</code>)</li>
+<li>База данных для хранения пользователей</li>
+<li>Типы пользователей</li>
+<li>Изменение типа пользователей (создателем)</li>
+<li>Информация о себе из базы данных</li>
+<li>Информация о других пользователях</li>
+<li>Ограничение на просмотр информации</li>
+<li>Просмотр информации об одногруппниках</li>
+<li>Выбор случайного дежурного</li>
+<li>Учёт дежурных</li>
+<li>Предпочтения по дежурным</li>
+<li>Хранение расписания</li>
+<li>Учёт пропусков дежурства</li>
+<li>Хранение ДЗ и напоминания по расписанию</li>
+</ul>
+<hr />
+<h2 id="_3">Команды</h2>
+<ul>
+<li><code>Калик</code> - можно использовать как проверку на онлайн бота, просто отзывается на кличку.</li>
+<li><code>Калик, пинг</code> — проверка, что бот онлайн</li>
+<li><code>Калик, айди @Username/упоминание</code> — показать ID пользователя.</li>
+<li><code>Калик, мой айди</code> - показать твой айди</li>
+<li><code>Калик, что ты умеешь</code> или же <code>калик умеешь</code> - узнать, что умеет Калик (пока там заполнитель)</li>
+<li><code>Калик, обо мне</code> - узнать информацию о себе из базы данных</li>
+<li><code>Калик, узнать о 1234556789</code> - узнать о пользователе (пока на это права есть только у основателя.</li>
+<li><code>Калик, изменить имя 123456789 Имя Фамилия Отчество Группа и так далее</code> - записать на место имени пользователя в базе данных другой текст</li>
+<li><code>Калик, изменить тип 123456789 guest/student/elder/curator/admin</code> - изменить тип пользователя
+Экспериментальные:</li>
+<li><code>Калик, в группу 123356789 is-12-25</code> - изменяет группу пользователя на определённую.</li>
+<li><code>Калик, о группе is-12-25</code> - методом перебора среди всех пользователей ищет тех, кто находится в указанной группе.
+Специальные:</li>
+<li><code>Калик, ты тут?</code> или же <code>калик тут</code> - узнать, в сети ли калик. Он просто отвечает "Я тут)" и на этом всё.</li>
+</ul>
+<hr />
+<h2 id="_4">Уровни пользователей:</h2>
+<ul>
+<li>
+<ul>
+<li><code>guest</code> - Гость, стандартный пользователь (ранг 0).</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><code>student</code> - Студент, повышенный пользователь (ранг 1), имеет привязку к группе и информацию о дежурстве.</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><code>elder</code> - Староста, повышенный пользователь (ранг 2), имеет всё то же что и студент, но дополнительно имеет право изменять тип пользователя с <code>guest</code> на <code>student</code></li>
+</ul>
+</li>
+<li>
+<ul>
+<li><code>curator</code> - Куратор, ещё более повышенные права (ранг 3):</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>
+<ul>
+<li>отсутствие информации о дежурств</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>
+<ul>
+<li>прикрепление к группе</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>
+<ul>
+<li>возможность изменить тип пользователя с <code>guest</code> на <code>student</code>, а также на <code>elder</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><code>admin</code> - Админ, максимальные права (ранг 4)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>
+<ul>
+<li>Выдать куратора</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>
+<ul>
+<li>Узнать о любом пользователе бота</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="_5">Технологии</h2>
+<ul>
+<li>Python</li>
+<li>Библиотека для Telegram‑бота: pyTelegramBotAPI</li>
+</ul>
+<hr />
+<h2 id="_6">Установка</h2>
+<ol>
+<li>Клонируй репозиторий:</li>
+</ol>
+<pre><code>git clone https://github.com/VayLorm/Kalikbot.git
+cd Kalikbot
+</code></pre>
+<ol>
+<li>Создай файл <code>.env</code> и добавь туда переменные окружения:</li>
+</ol>
+<pre><code>TOKEN=&quot;твой_токен&quot;
+FOUNDER_ID=&quot;айди_создателя&quot;
+</code></pre>
+<ol>
+<li>Установи зависимости:</li>
+</ol>
+<pre><code>pip install -r requirements.txt
+</code></pre>
+<ol>
+<li>Запусти бота:</li>
+</ol>
+<pre><code>python main-remake.py
+</code></pre>
+<hr />
+<h2 id="_7">Конфигурация</h2>
+<table>
+<thead>
+<tr>
+<th>Переменная</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TOKEN</td>
+<td>Токен Telegram‑бота</td>
+</tr>
+<tr>
+<td>FOUNDER_ID</td>
+<td>ID пользователя‑создателя (администратора основного)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_8">Структура проекта</h2>
+<p>Пример структуры:</p>
+<pre><code>Kalikbot/
+├── main-remake.py            — главный исполняемый файл бота
+├── database.py               — логика работы с базой данных
+├── database-sample.json      — пример структуры базы данных
+├── modules/                  — вспомогательные модули (команды, утилиты)
+├── permissions.json          — настройки ролей и прав
+├── requirements.txt          — список зависимостей
+├── .gitignore
+├── .gitattributes
+└── .env                      — файл конфигурации (не в репо, создаём сами для работы бота)
+</code></pre>
+<hr />
+<h2 id="_9">Разработка</h2>
+<ul>
+<li>При внесении новых команд / модулей — придерживайся структуры в <code>modules</code></li>
+<li>Используй <code>permissions.json</code> для ролей / прав</li>
+<li>Если добавляешь функции, требующие хранения данных — обнови <code>database.py</code> и <code>database-sample.json</code></li>
+<li>Сделай тестовый запуск локально перед деплоем</li>
+</ul>
+<hr />
+<h2 id="_10">Лицензия</h2>
+<p>Пока лицензии нет :3
+Это хобби проект, и поэтому все права принадлежат мне. Но, я с удовольствием укажу в контактах (раздел ниже) ещё кого-нибудь, если поможете в разработке.</p>
+<hr />
+<h2 id="_11">Контакты / Автор</h2>
+<ul>
+<li>Автор: MayITNick (k1university)</li>
+<li>GitHub: https://github.com/VayLorm/kalikbot</li>
+<li>Если находишь баги или хочешь предложить функцию — открывай Issue на GitHub</li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2025-09-15 07:31:37.917043+00:00
+-->
